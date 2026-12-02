@@ -16,7 +16,7 @@
     "ts": "tsc -b"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.5",
+    "@babel/core": "^7.29.7",
     "@babel/preset-env": "^7.28.5",
     "@babel/preset-typescript": "^7.28.5",
     "@changesets/cli": "^2.29.8",
