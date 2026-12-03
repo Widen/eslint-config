@@ -16,3 +16,4 @@ tsconfig.tsbuildinfo
 
 #Other
 .DS_Store
+.env*

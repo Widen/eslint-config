@@ -5,7 +5,7 @@
     "lint": "eslint ."
   },
   "devDependencies": {
-    "@babel/core": "^7.28.5",
+    "@babel/core": "^7.29.7",
     "@babel/eslint-parser": "^7.28.5",
     "eslint": "^9.39.1",
     "eslint-config-widen": "workspace:^",
